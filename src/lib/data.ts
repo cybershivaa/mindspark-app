@@ -1,0 +1,17 @@
+export const affirmations = [
+  "I am deserving of happiness and love.",
+  "I am capable of achieving my dreams.",
+  "I choose to be positive and grateful today.",
+  "I am strong, resilient, and can overcome any challenge.",
+  "I trust myself to make the right decisions.",
+  "I am proud of the person I am becoming.",
+  "I release all doubts and fears.",
+  "My potential is limitless.",
+  "I am in control of my own happiness.",
+  "I radiate confidence and self-worth.",
+  "Every day is a new opportunity to grow.",
+  "I am at peace with my past and excited for my future.",
+  "I attract positive energy and opportunities.",
+  "My thoughts and feelings are valid.",
+  "I am worthy of respect and kindness.",
+];
